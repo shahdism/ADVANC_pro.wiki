@@ -23,11 +23,11 @@ project strucrure
 ***
 ##  Tools and Technologies
 
-1.MySQL
-2.NodeJs
-3.Zoom
-4.Trello
-5.Vs Code
+*  MySQL
+*  NodeJs
+*  Zoom
+*  Trello
+*  Vs Code
 
 ***
 
