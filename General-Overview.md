@@ -1,4 +1,4 @@
-  Project Structure 
+##  Project Structure 
 
 **1.Models folder**:This folder is dedicated to setting up connections with the database (MySQL), and any other system requirements.
 
@@ -21,7 +21,7 @@ project strucrure
 
 
 ***
-**## Tools and Technologies**
+##  Tools and Technologies
 
 1.MySQL
 2.NodeJs
@@ -31,6 +31,6 @@ project strucrure
 
 ***
 
-**## Running the Project **
+## Running the Project 
 ***
 node mainn.js
