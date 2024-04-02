@@ -1,4 +1,4 @@
-**##  Project Structure **
+  Project Structure 
 
 **1.Models folder**:This folder is dedicated to setting up connections with the database (MySQL), and any other system requirements.
 
